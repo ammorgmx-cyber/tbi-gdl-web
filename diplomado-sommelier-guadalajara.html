@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Curso Sommelier Profesional Guadalajara</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GR5XZ3DWLH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-GR5XZ3DWLH');
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M5W96WB');</script>
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1002753228748144');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1002753228748144&ev=PageView&noscript=1"
+/></noscript>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css" />
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+<style>
+:root {
+  --morado-vino: #4A1942;
+  --dorado: #E8A020;
+  --azul-marino: #1A2344;
+  --borgona: #7B2D42;
+  --blanco: #FFFFFF;
+  --gris-claro: #F5F5F5;
+  --gris-texto: #4A4A4A;
+}
+
+/* BASE */
+html, body {
+  background-color: var(--blanco);
+  color: var(--gris-texto);
+  font-family: 'Open Sans', sans-serif;
+  padding-top: 120px; /* compensa navbar fixed */
+}
+
+h1,h2,h3,h4 {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--morado-vino);
+}
+
+/* NAVBAR */
+.navbar { max-width:100%; overflow-x:hidden; box-sizing:border-box; }
+.navbar.is-fixed-top { background:var(--blanco); box-shadow:0 2px 6px rgba(0,0,0,0.08); padding:0.25rem 0; }
+.navbar-item, .navbar-link{ color:var(--gris-texto); font-weight:600; }
+.navbar-item:hover, .navbar-link:hover{ color:var(--morado-vino); }
+
+/* LOGO */
+.navbar-item img{ max-height:none !important; }
+.navbar-brand .navbar-item{ height:120px; display:flex; align-items:center; padding:0; }
+.navbar-brand .navbar-item img{ height:100px; width:auto; }
+
+/* BOTON HEADER */
+.btn-inscribirme{ background:var(--dorado); border:none; color:var(--morado-vino); font-weight:600; }
+.btn-inscribirme:hover{ background:var(--morado-vino); color:var(--blanco); }
+
+/* HERO */
+.hero{ background:url('FOTO-HERO-LUMINICA.jpg') center/cover no-repeat; position:relative; min-height:60vh; }
+.hero-overlay{ position:absolute; inset:0; background:linear-gradient(to bottom,rgba(74,25,66,0.75),rgba(74,25,66,0.85)); display:flex; align-items:center; justify-content:center; }
+.hero-text{ max-width:800px; text-align:center; color:var(--blanco); padding:2rem; }
+.hero-text h1{ color:var(--blanco); }
+.hero-text p{ color:var(--gris-claro); }
+
+/* SECCIONES */
+.section-white{ background:var(--blanco); padding:4rem 0; }
+.section-gray{ background:var(--gris-claro); padding:4rem 0; }
+.pill{ display:inline-block; padding:0.25rem 0.75rem; border-radius:999px; background:var(--azul-marino); color:var(--blanco); font-size:0.8rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; }
+.foto-seccion{ width:100%; height:260px; object-fit:cover; border-radius:12px; display:block; }
+
+/* CARDS */
+.card-level{ background:var(--blanco); border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.04); padding:1.75rem; height:100%; }
+.highlight-box{ border-left:4px solid var(--dorado); padding-left:1rem; margin:1rem 0; background:#FFF8E6; }
+.highlight-label{ font-weight:600; color:var(--morado-vino); }
+.box-light{ background:var(--blanco); border-radius:12px; padding:1.5rem; box-shadow:0 6px 18px rgba(0,0,0,0.08); }
+.logos-certificaciones { display: flex; justify-content: center; align-items: center; gap: 3rem; margin-top: 2.5rem; margin-bottom: 1rem; flex-wrap: wrap; } .logos-certificaciones img { height: 70px; width: auto; opacity: 0.85; transition: opacity 0.3s ease; } .logos-certificaciones img:hover { opacity: 1; }
+
+/* PROXIMOS INICIOS */
+.section-proximos{ background:var(--morado-vino); padding:4rem 0; }
+.section-proximos h2.title{ color:var(--blanco); }
+.section-proximos>.container>p{ color:rgba(255,255,255,0.85); line-height:1.55; }
+.section-proximos .box-light{ background:#fff; border-radius:14px; padding:1.75rem; box-shadow:0 10px 28px rgba(0,0,0,0.18); border-left:5px solid var(--dorado); transition:transform .15s, box-shadow .15s; }
+.section-proximos .box-light:hover{ transform:translateY(-4px); box-shadow:0 16px 36px rgba(0,0,0,0.22); }
+
+/* VENTAJAS */
+.section-ventajas{ background:var(--azul-marino); padding:4rem 0; color:var(--blanco); }
+.ventajas-titulo{ color:var(--blanco); text-align:center; margin-bottom:2.5rem; }
+.ventaja-item{ background:var(--blanco); border-radius:14px; padding:1.75rem; margin-bottom:2rem; border-left:5px solid var(--morado-vino); box-shadow:0 8px 22px rgba(0,0,0,0.12); }
+.ventaja-subtitulo{ color:var(--morado-vino); font-weight:700; margin-bottom:0.5rem; }
+.section-ventajas p{ color:var(--gris-texto); line-height:1.6; }
+
+/* ANIMACIONES */
+.boton-salto{ transition:transform .18s, box-shadow .18s; }
+.boton-salto:hover{ transform:translateY(-6px); box-shadow:0 12px 28px rgba(232,160,32,0.35); }
+.boton-latido{ animation:latido 2.8s ease-in-out infinite; }
+@keyframes latido{ 0%{transform:scale(1)} 10%{transform:scale(1.1)} 20%{transform:scale(1)} 100%{transform:scale(1)} }
+@keyframes bounce{ 0%,100%{transform:translateY(0)} 5%{transform:translateY(-10px)} 10%{transform:translateY(0)} }
+
+/* FOOTER */
+.footer{ background:var(--blanco); border-top:1px solid #ddd; color:var(--gris-texto); padding:2rem 1rem; }
+
+/* RESPONSIVE */
+@media (max-width:768px){
+  .navbar-brand .navbar-item img{ height:58px; }
+  .navbar-brand .navbar-item{ height:80px; }
+  .container{ padding-left:1.25rem; padding-right:1.25rem; }
+  .hero{ min-height:70vh; }
+}
+.nota-estandar{ font-size:0.75rem; color:rgba(0,0,0,0.45); text-align:center; margin-top:0.75rem; }
+</style>
+</head>
+
+<body id="inicio">
+
+<!-- HEADER -->
+<nav class="navbar is-fixed-top">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="#inicio">
+      <img src="https://www.thebartendersinstitute.com/DF/images/thebertendersinstitute_logo.png"
+           alt="The Bartenders Institute"
+           style="height:78px; width:auto;">
+    </a>
+
+    <a role="button" class="navbar-burger" data-target="mainNavbar">
+      <span></span><span></span><span></span>
+    </a>
+  </div>
+
+  <div id="mainNavbar" class="navbar-menu">
+    <div class="navbar-end">
+      <a href="#programa" class="navbar-item">Programa</a>
+      <a href="#niveles" class="navbar-item">Niveles</a>
+      <a href="#experiencias" class="navbar-item">Experiencias</a>
+      <a href="#certificaciones" class="navbar-item">Certificaciones</a>
+      <a href="#costos" class="navbar-item">Costos</a>
+      <a href="#proximos-inicios" class="navbar-item">Próximos inicios</a>
+      <a href="#proximos-inicios" class="navbar-item">
+        <button class="button btn-inscribirme">Inscribirme</button>
+      </a>
+     
+
+      
+      
+      
+    </div>
+  </div>
+</nav>
+
+<!-- HERO OSCURO -->
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-text">
+      <h1 class="title is-1">Curso <i><b>SOMMELIER</b></i> Profesional Guadalajara</h1>
+      <p class="subtitle is-4">
+        Formación estructurada en 5 niveles de 2 meses c/u, con sesiones de 3 horas, diseñada para llevarte desde los fundamentos del vino hasta el dominio del servicio profesional, maridaje y operación en restaurante.
+      </p>
+      <div style="margin-top:1.5rem;">
+        <a href="#proximos-inicios" class="button is-medium" style="background:var(--dorado); color:var(--morado-vino); border:none; margin-right:0.5rem;">
+          Ver próximos inicios
+        </a>
+        <a href="#costos" class="button is-medium" style="background:var(--blanco); color:var(--morado-vino); border:none;">
+          Ver costos
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE EL PROGRAMA -->
+<section class="section-gray" id="programa">
+  <div class="container">
+    <div class="columns is-vcentered">
+      <div class="column is-6">
+        <span class="pill">Sommelier Profesional Guadalajara</span>
+        <h2 class="title is-3" style="margin-top:1rem;">Formación profesional en sommelería con enfoque integral</h2>
+        <p>
+          Formar sommeliers profesionales capaces de analizar, interpretar y comunicar el vino con criterio propio, a través de una progresión académica de cinco niveles que integran fundamentos técnicos, conocimiento profundo de regiones del mundo, especialización en vino mexicano y dominio del servicio y maridaje.
+        </p>
+        <p style="margin-top:0.75rem;">
+          El programa desarrolla habilidades sensoriales, culturales y operativas que permiten al alumno desempeñarse con seguridad en restaurantes, vinícolas, tiendas especializadas y proyectos personales relacionados con el vino.
+        </p>
+      </div>
+      <div class="column is-6">
+       <img src="img/4W.png" alt="Aula de cata" class="foto-seccion">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENTAJAS Y BENEFICIOS DEL PROGRAMA -->
+<section class="section-ventajas">
+  <div class="container">
+    <h2 class="title is-3 ventajas-titulo">Ventajas y beneficios del programa</h2>
+
+    <div class="ventaja-item">
+      <h3 class="ventaja-subtitulo">Formación modular en 5 niveles</h3>
+      <p>
+        Estructura flexible y progresiva que permite avanzar de acuerdo con la planeación profesional y la disponibilidad personal de cada alumno. El estudiante construye su ruta formativa paso a paso, con claridad y autonomía.
+      </p>
+    </div>
+
+    <div class="ventaja-item">
+      <h3 class="ventaja-subtitulo">Entrenamiento sensorial exclusivo basado en química del aroma</h3>
+      <p>
+        Sistema de sustancias puras desarrollado por el IMDA y uso de Le Nez du Vin para entrenar la memoria olfativa desde el Nivel 1. El programa aplica principios de la ISO 8586 para la selección y entrenamiento de jueces sensoriales, garantizando un desarrollo técnico riguroso y profesional.
+      </p>
+    </div>
+
+    <div class="ventaja-item">
+      <h3 class="ventaja-subtitulo">Especialización en vino mexicano</h3>
+      <p>
+        Un nivel completo dedicado a regiones, estilos, productores y tendencias del vino nacional, complementado con una visita académica a una vinícola local.
+      </p>
+    </div>
+
+    <div class="ventaja-item">
+      <h3 class="ventaja-subtitulo">Dominio del servicio y maridaje</h3>
+      <p>
+        Formación práctica en protocolos de servicio, manejo de cava, temperaturas, cristalería, decantación y diseño de maridajes, reforzada con una visita de observación a un restaurante de alta operación.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- NIVELES -->
+<section class="section-gray" id="niveles">
+  <div class="container">
+    <h2 class="title is-3">Estructura del programa · 5 niveles de 2 meses</h2>
+
+  <!-- NIVEL 1 -->
+<div class="columns is-vcentered">
+  <div class="column is-6">
+    <div class="card-level">
+      <span class="pill">Nivel 1</span>
+      <h3 class="title is-4" style="margin-top:1rem;">Fundamentos del Vino & Cata Básica</h3>
+      <p><strong>Duración:</strong> 2 meses · 8 sesiones de 3 horas</p>
+      <p><strong>Precio:</strong> $10,830 MXN</p>
+      <p style="margin-top:0.75rem;">
+        Este nivel construye la base técnica y sensorial del futuro sommelier. El alumno comprende cómo nace el vino desde el viñedo hasta la bodega, aprende los estilos fundamentales y desarrolla una técnica inicial de cata.
+      </p>
+      <div class="highlight-box">
+        <span class="highlight-label">Objetivo:</span> Comprender viticultura, vinificación y estilos de vino, y desarrollar técnica de cata básica.
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-6">
+    <img src="img/5W.png" alt="Visita Viñedo Chapala" class="foto-seccion">
+  </div>
+</div>
+
+
+<!-- NIVEL 2 -->
+<div class="columns is-vcentered" style="margin-top:2.5rem;">
+  <div class="column is-6">
+    <div class="card-level">
+      <span class="pill">Nivel 2</span>
+      <h3 class="title is-4" style="margin-top:1rem;">Viejo Mundo Clásico</h3>
+      <p><strong>Duración:</strong> 2 meses · 8 sesiones de 3 horas</p>
+      <p><strong>Precio:</strong> $10,830 MXN</p>
+      <p><strong>Requisito:</strong> Nivel 1</p>
+      <p style="margin-top:0.75rem;">
+        Francia, Italia, España y Portugal estudiados desde geografía, clima, variedades, estilos y sistemas de calidad. Catas representativas en cada sesión.
+      </p>
+      <div class="highlight-box">
+        <span class="highlight-label">Objetivo:</span> Identificar estilos, regiones y denominaciones del Viejo Mundo Clásico.
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-6">
+    <img src="img/7W.png" alt="Aula de cata" class="foto-seccion">
+  </div>
+</div>
+
+
+<!-- NIVEL 3 -->
+<div class="columns is-vcentered" style="margin-top:2.5rem;">
+  <div class="column is-6">
+    <div class="card-level">
+      <span class="pill">Nivel 3</span>
+      <h3 class="title is-4" style="margin-top:1rem;">Viejo Mundo Extendido & Nuevo Mundo</h3>
+      <p><strong>Duración:</strong> 2 meses · 8 sesiones de 3 horas</p>
+      <p><strong>Precio:</strong> $10,830 MXN</p>
+      <p><strong>Requisito:</strong> Nivel 2</p>
+      <p style="margin-top:0.75rem;">
+        Alemania, Austria, Grecia, Hungría, Suiza, Chile, Argentina, EUA, Australia, Nueva Zelanda, Sudáfrica, Uruguay y China.
+      </p>
+      <div class="highlight-box">
+        <span class="highlight-label">Objetivo:</span> Comprender diversidad global del vino y estilos modernos.
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-6">
+    <img src="img/2W.png" alt="Aula de cata" class="foto-seccion">
+  </div>
+</div>
+
+
+<!-- NIVEL 4 -->
+<div class="columns is-vcentered" style="margin-top:2.5rem;">
+  <div class="column is-6">
+    <div class="card-level">
+      <span class="pill">Nivel 4</span>
+      <h3 class="title is-4" style="margin-top:1rem;">México: Regiones, Estilos y Productores</h3>
+      <p><strong>Duración:</strong> 2 meses · 8 sesiones de 3 horas</p>
+      <p><strong>Precio:</strong> $10,830 MXN</p>
+      <p><strong>Requisito:</strong> Nivel 3</p>
+      <p style="margin-top:0.75rem;">
+        Regiones vitivinícolas de México, uvas, estilos, productores y tendencias. Catas profundas de vinos mexicanos.
+      </p>
+      <div class="highlight-box">
+        <span class="highlight-label">Objetivo:</span> Dominar el panorama del vino mexicano.
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-6">
+    <img src="img/4W.png" alt="Aula de cata" class="foto-seccion">
+  </div>
+</div>
+
+
+<!-- NIVEL 5 -->
+<div class="columns is-vcentered" style="margin-top:2.5rem;">
+  <div class="column is-6">
+    <div class="card-level">
+      <span class="pill">Nivel 5</span>
+      <h3 class="title is-4" style="margin-top:1rem;">Servicio Profesional, Maridaje & Destilados</h3>
+      <p><strong>Duración:</strong> 2 meses · 8 sesiones de 3 horas</p>
+      <p><strong>Precio:</strong> $10,830 MXN</p>
+      <p><strong>Requisito:</strong> Nivel 4</p>
+      <p style="margin-top:0.75rem;">
+        Servicio del vino, cristalería, temperaturas, decantación, espumosos, maridaje clásico y contemporáneo, introducción a destilados.
+      </p>
+      <div class="highlight-box">
+        <span class="highlight-label">Objetivo:</span> Dominar servicio profesional y maridaje.
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-6">
+    <img src="img/8W.png" alt="Aula de cata" class="foto-seccion">
+  </div>
+</div>
+
+
+  </div>
+</section>
+
+<!-- EXPERIENCIAS -->
+<section class="section-white" id="experiencias">
+  <div class="container">
+    <h2 class="title is-3">Experiencias formativas dentro del diplomado</h2>
+
+    <!-- VISITA A VIÑEDOS -->
+    <div class="columns is-vcentered">
+      <div class="column is-6">
+       <img src="img/9W.png" alt="Aula de cata" class="foto-seccion">
+      </div>
+      <div class="column is-6">
+        <span class="pill">Nivel 1</span>
+        <h3 class="title is-4" style="margin-top:1rem;">Visita Académica a Viñedos de Chapala</h3>
+        <p class="subtle">Durante el Nivel 1 - Fundamentos del Vino & Cata Básica</p>
+        <p style="margin-top:0.75rem;">
+          La formación inicia con una experiencia que conecta al alumno con el origen del vino. Durante esta visita
+          académica a un viñedo en la ribera de Chapala, los estudiantes recorren las parcelas, conocen las prácticas
+          de viticultura de la región y observan de primera mano cómo influyen el clima, el suelo y la variedad en la
+          calidad de la uva. La sesión incluye una explicación técnica del proceso de vinificación y una cata guiada
+          para reforzar los conceptos aprendidos en clase.
+        </p>
+        <div class="highlight-box">
+          <span class="highlight-label">Propósito formativo:</span>
+          Comprender el vino desde su origen, relacionar teoría con práctica y desarrollar una base sensorial sólida
+          antes de estudiar regiones del mundo.
+        </div>
+      </div>
+    </div>
+
+    <!-- PRÁCTICA EN RESTAURANTE -->
+    <div class="columns is-vcentered" style="margin-top:2.5rem;">
+      <div class="column is-6 is-hidden-desktop">
+        <img src="img/10W.png" alt="Aula de cata" class="foto-seccion">
+      </div>
+      <div class="column is-6">
+        <span class="pill">Nivel 5</span>
+        <h3 class="title is-4" style="margin-top:1rem;">Práctica de Observación en Servicio y Maridaje</h3>
+        <p class="subtle">Durante el Nivel 5 - Servicio Profesional, Maridaje & Destilados</p>
+        <p style="margin-top:0.75rem;">
+          En la etapa final del diplomado, los alumnos realizan una práctica en un restaurante de alta operación en
+          Guadalajara. Esta visita de campo está diseñada para observar de manera estructurada cómo se ejecuta el
+          servicio del vino en un entorno real: manejo de cava, temperaturas, cristalería, decantación, servicio,
+          interacción con el equipo de sala y aplicación de maridajes en un contexto gastronómico profesional.
+        </p>
+        <p>
+          La experiencia es guiada por el instructor, quien orienta al grupo para analizar los protocolos, flujos de
+          trabajo y decisiones de servicio que distinguen a un sommelier en operación. La experiencia permite la
+          observación académica enfocada en comprender la dinámica real del servicio del vino en un restaurante de
+          alto nivel.
+        </p>
+        <div class="highlight-box">
+          <span class="highlight-label">Propósito formativo:</span>
+          Comprender la operación real del servicio del vino, analizar protocolos profesionales y reforzar las
+          habilidades necesarias para desempeñarse con seguridad en un entorno gastronómico.
+        </div>
+      </div>
+      <div class="column is-6 is-hidden-touch">
+         <img src="img/10W.png" alt="Aula de cata" class="foto-seccion">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICACIONES -->
+<section class="section-gray" id="certificaciones">
+  <div class="container">
+    <h2 class="title is-3">Certificaciones al completar los 5 niveles</h2>
+
+    <div class="columns">
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-4">Diplomado Sommelier Profesional</h3>
+          <p>
+            Otorgado por la Academia Mexicana de Mixología, este diplomado acredita la formación integral del alumno
+            en análisis sensorial, regiones del mundo, vino mexicano, servicio profesional y maridaje. Representa una
+            preparación completa y estructurada en sommeliería contemporánea.
+          </p>
+        </div>
+      </div>
+
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-4">Certificación Oficial EC0314</h3>
+          <p>
+            Certificación “Manejo práctico del vino en establecimientos de venta y consumo”, emitida por
+            SEP-CONOCER. Es la única certificación profesional en sommelería en México que se registra directamente
+            en la Constancia de Situación Profesional dentro del Registro Nacional de Profesionistas.
+          </p>
+          <p style="margin-top:0.5rem;">
+            Acredita las competencias operativas del sommelier en servicio, manejo de cava, temperaturas,
+            cristalería, apertura, decantación y atención al comensal.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="logos-certificaciones"> 
+    <img src="img/logo-amm.png" alt="Academia Mexicana de Mixología"> 
+    <img src="img/logo-conocer.png" alt="CONOCER SEP"> 
+    <img src="img/logo-cmv.png" alt="Consejo Mexicano Vitivinícola"> 
+    <img src="img/logo-canirac.png" alt="CANIRAC"> </div>
+    
+    <p class="nota-estandar">
+  Nota: CANIRAC y el Consejo Mexicano Vitivinícola son organismos desarrolladores de la certificación EC0314.
+</p>
+
+</section>
+
+<!-- COSTOS -->
+<section class="section-white" id="costos">
+  <div class="container">
+    <h2 class="title is-3">Costos vigentes 2026</h2>
+    <p>
+      La estructura de inversión del programa está diseñada para ser clara, accesible y alineada con la progresión
+      por niveles. La inscripción se paga una sola vez al ingresar al programa, y cada nivel se liquida de manera
+      independiente.
+    </p>
+
+    <div class="columns" style="margin-top:1.5rem;">
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-5">Inscripción</h3>
+          <p><strong>$3,000 MXN</strong></p>
+          <p class="subtle">
+            Pago único al ingresar al programa. Asegura tu lugar y activa tu acceso a la ruta completa de formación.
+          </p>
+        </div>
+      </div>
+
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-5">Pago por nivel</h3>
+          <p><strong>$10,830 MXN</strong> por nivel.</p>
+          <p class="texto-aclaratorio">
+            Este pago no incluye gastos de experiencias (visitas, prácticas de campo, restaurantes) ni los gastos
+            correspondientes al proceso de certificación oficial EC0314.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <p class="subtle" style="margin-top:1rem;">
+      Cada nivel se paga de manera independiente, lo que hace el programa accesible y permite avanzar al ritmo del
+      alumno. 
+    </p>
+  </div>
+</section>
+
+<!-- PRÓXIMOS INICIOS -->
+<section class="section-proximos" id="proximos-inicios">
+  <div class="container">
+    <h2 class="title is-3">Próximos inicios</h2>
+    <p>
+      Consulta las fechas de inicio de los niveles disponibles. Solo el Nivel 1 requiere llenar formato de inscripción; los niveles posteriores se coordinan directamente con tu asesor académico.
+    </p>
+
+    <div class="columns" style="margin-top:1.5rem;">
+
+      <!-- NIVEL 1 -->
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-4">Nivel 1 - Fundamentos del Vino</h3>
+
+
+         <p class="highlight-label">Grupo Sábado por la mañana</p>
+          <p>Inicio: 18 de abril</p>
+          <p>Horario: 10:00 am - 1:00 pm</p>
+          <p><span class="highlight-label">Estado:</span> Inscripciones abiertas</p> 
+          
+          
+          
+
+          <hr>
+        <p class="highlight-label" style="margin-top:0.75rem;">Grupo Lunes por la noche</p>
+          <p>Inicio: 20 de abril</p>
+          <p>Horario: 7:00 pm - 10:00 pm</p>
+          <p><span class="highlight-label">Estado:</span> Inscripciones abiertas</p>
+         
+          
+          
+        </div>
+      </div>
+
+      <!-- NIVEL 2 -->
+      <div class="column is-6">
+        <div class="box-light">
+          <h3 class="title is-4">Nivel 2 - Viejo Mundo Clásico</h3>
+
+          <p class="highlight-label" style="margin-top:0.75rem;">Grupo Lunes por la noche</p>
+          <p>Inicio: 1 de junio</p>
+          <p>Horario: 7:00 pm - 10:00 pm</p>
+          <p><span class="highlight-label">Estado:</span> Programado</p>
+
+          <hr>
+
+          <p class="highlight-label">Grupo Sábado por la mañana</p>
+          <p>Inicio: 13 de junio</p>
+          <p>Horario: 10:00 am - 1:00 pm</p>
+          <p><span class="highlight-label">Estado:</span> Programado</p>
+
+
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTONES GENERALES -->
+    <div style="margin-top:2rem;">
+      
+      <!-- INSCRIBIRME (IZQUIERDA) -->
+<a class="button is-medium boton-latido"
+   href="https://thebartendersinstitute.com/inscripciones/inscripcion.php"
+   style="background:var(--dorado); color:var(--morado-vino); border:none; margin-right:0.75rem;">
+  Inscribirme ahora
+</a>
+
+      <!-- MÁS INFORMACIÓN (DERECHA) -->
+      <a class="button is-medium"
+         href="https://wa.me/5213315282838?text=Hola,%20vengo%20de%20la%20página%20del%20Programa%20de%20Formación%20en%20Vino.%20Me%20gustaría%20hacer%20una%20consulta."
+         target="_blank"
+         style="background:var(--blanco); color:var(--morado-vino); border:1px solid var(--morado-vino);">
+        Solicitar más información
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- CONTACTO -->
+<section class="section-white" id="contacto">
+  <div class="container">
+    <h2 class="title is-3">Ubicación y contacto</h2>
+
+    <div class="columns">
+      <div class="column is-6">
+        <p><strong>Dirección:</strong></p>
+        <p>Av. Faro 2350, Verde Valle, 44550 Guadalajara, Jal.</p>
+
+        <img src="https://thebartendersinstitute.com/images/tbi_guadalajara.jpg" alt="Aula de cata" class="foto-seccion" style="margin-top:1.5rem;">
+        
+
+        <p style="margin-top:1rem;">
+          <strong>The Bartenders Institute</strong><br>
+          Somos una institución establecida en 2008 para capacitación especializada en Mixología y Bartending.
+        </p>
+
+        <p style="margin-top:0.5rem;">
+          Whatsapp: 33 15281838<br>
+          Email: info@thebartendersinstitute.com<br>
+          Web: www.thebartendersinstitute.com
+        </p>
+
+        <p style="margin-top:0.5rem;">
+          <strong>Previa cita</strong><br>
+          Sede: Av Faro 2350, Verde Valle, 44550 Guadalajara, Jal.
+        </p>
+      </div>
+
+      <div class="column is-6">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17636.61917207985!2d-103.40011573908002!3d20.651630273435167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428af74ae3d3685%3A0x3367e23ca6b79ba5!2sThe%20Bartenders%20Institute!5e1!3m2!1ses!2smx!4v1772444310107!5m2!1ses!2smx"
+          width="100%" 
+          height="380" 
+          style="border:0; border-radius:12px;" 
+          allowfullscreen 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="content has-text-centered">
+    <p><strong>The Bartenders Institute</strong> · Academia Mexicana de Mixología</p>
+    <p>Curso Sommelier Profesional Guadalajara · Diplomado + Certificación Oficial EC0314</p>
+    <p class="subtle">© 2026 · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<!-- NAVBAR BURGER SCRIPT -->
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const burgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+    if (burgers.length > 0) {
+      burgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    }
+  });
+</script>
+
+<a href="https://wa.me/5213315282838?text=Hola,%20tengo%20una%20consulta%20sobre%20el%20Programa%20de%20Formación%20en%20Vino."
+   class="boton-whatsapp-sticky"
+   target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+
+
+
+</body>
+</html>

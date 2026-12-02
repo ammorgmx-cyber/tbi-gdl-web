@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home3/thebart1/public_html/
+    - /bin/cp *.html $DEPLOYPATH
+    - /bin/cp -R images/. ${DEPLOYPATH}images/

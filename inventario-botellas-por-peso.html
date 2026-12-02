@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventario de Botellas por Peso en Bares | Método TBI | The Bartenders Institute</title>
+<meta name="description" content="Guía técnica completa del Método TBI de Inventario por Peso para bares. Fórmulas, tabla de densidades, procedimiento paso a paso y app gratuita TBI Inventory.">
+<link rel="canonical" href="https://www.thebartendersinstitute.com/DF/inventario-botellas-por-peso.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inventario de Botellas por Peso en Bares | Método TBI">
+<meta property="og:description" content="Guía técnica del Método TBI de Inventario por Peso. Fórmulas, densidades y app gratuita para bares, restaurantes y hoteles.">
+<meta property="og:image" content="https://www.thebartendersinstitute.com/DF/imagenes/tbi_ciudad_de_mexico.jpg">
+<meta property="fb:app_id" content="115327100266312">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9GDPW96K81"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9GDPW96K81');
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TCBN2ZQ');</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2837409509850383');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2837409509850383&ev=PageView&noscript=1"/></noscript>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cómo hacer inventario de botellas por peso en bares — Método TBI",
+  "description": "Guía técnica completa del Método TBI de Inventario por Peso para bares, restaurantes y hoteles. Incluye fórmulas, tabla de densidades de 30+ productos y app gratuita.",
+  "author": {"@type": "Organization", "name": "The Bartenders Institute", "url": "https://www.thebartendersinstitute.com"},
+  "publisher": {"@type": "Organization", "name": "The Bartenders Institute", "url": "https://www.thebartendersinstitute.com", "logo": {"@type": "ImageObject", "url": "https://thebartendersinstitute.com/logo.svg"}},
+  "datePublished": "2026-05-25",
+  "dateModified": "2026-05-25",
+  "mainEntityOfPage": "https://www.thebartendersinstitute.com/DF/inventario-botellas-por-peso.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Cómo hacer inventario de botellas por peso en un bar — Método TBI",
+  "description": "Procedimiento técnico en 4 pasos para implementar el control de inventario por peso en bares, restaurantes y hoteles.",
+  "tool": [{"@type": "HowToTool", "name": "Báscula digital"},{"@type": "HowToTool", "name": "Probeta de 100 mL"},{"@type": "HowToTool", "name": "App TBI Inventory"}],
+  "step": [
+    {"@type": "HowToStep", "position": 1, "name": "Registro e identificación única", "text": "Toda botella que se transfiere del almacén a la barra recibe una etiqueta con código único (A0001). Se registra su peso inicial completo (vidrio más líquido) como punto de partida."},
+    {"@type": "HowToStep", "position": 2, "name": "Operación de servicio", "text": "La botella se integra a la contrabarra para el servicio diario, dosificando los licores con jiggers para respetar las recetas del establecimiento."},
+    {"@type": "HowToStep", "position": 3, "name": "Pesaje de auditoría", "text": "Al concluir el periodo de inventario, se toma la botella identificada y se coloca en la báscula para registrar su peso actual en gramos."},
+    {"@type": "HowToStep", "position": 4, "name": "Conversión técnica a volumen", "text": "Se aplica la fórmula: Volumen Consumido (mL) = (Peso Inicial - Peso Actual) / Factor de Gravedad Específica."}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TBI Inventory",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "iOS, Android, Web",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"},
+  "url": "https://github.com/thebartendersinstitute/tbi-inventory",
+  "description": "App gratuita de código abierto para inventario de botellas por peso en bares, restaurantes y hoteles. Funciona sin internet, sin servidor, sin suscripción.",
+  "author": {"@type": "Organization", "name": "The Bartenders Institute"},
+  "license": "https://opensource.org/licenses/MIT"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "¿Por qué es mejor el inventario por peso que el inventario visual?", "acceptedAnswer": {"@type": "Answer", "text": "El inventario visual depende de la percepción de quien lo hace: dos personas mirando la misma botella pueden estimar contenidos diferentes. Bajo luz tenue, al cierre del turno, con botellas de formas irregulares, el error se multiplica. El pesaje elimina la subjetividad — la báscula siempre da el mismo número y con la densidad del líquido ese número se convierte directamente en mililitros."}},
+    {"@type": "Question", "name": "¿Cómo se calcula el volumen consumido de una botella por peso?", "acceptedAnswer": {"@type": "Answer", "text": "La fórmula es: Volumen Consumido (mL) = (Peso Inicial en gramos - Peso Actual en gramos) / Factor de Gravedad Específica del líquido. Por ejemplo, si una botella de licor de café pesaba 1,250 g y ahora pesa 980 g, los 270 g consumidos divididos entre el factor 1.095 resultan en 246.57 mL consumidos."}},
+    {"@type": "Question", "name": "¿Cuál es la densidad del Kahlúa para inventario por peso?", "acceptedAnswer": {"@type": "Answer", "text": "La gravedad específica operativa del Kahlúa (Coffee Liqueur) es de 1.079 g/mL según la tabla de referencia TBI. Esto significa que cada mililitro de Kahlúa pesa aproximadamente 1.079 gramos."}},
+    {"@type": "Question", "name": "¿Qué es TBI Inventory?", "acceptedAnswer": {"@type": "Answer", "text": "TBI Inventory es una aplicación gratuita y de código abierto desarrollada por The Bartenders Institute para hacer inventario de botellas por peso en bares, restaurantes y hoteles. Funciona como archivo HTML sin necesidad de servidor, se instala directamente desde el navegador en iOS y Android, y no requiere internet después de la primera carga."}},
+    {"@type": "Question", "name": "¿Cómo instalar TBI Inventory en el celular?", "acceptedAnswer": {"@type": "Answer", "text": "Descarga el archivo index.html del repositorio en GitHub (github.com/thebartendersinstitute/tbi-inventory). En Android ábrelo con Chrome y selecciona 'Agregar a pantalla de inicio'. En iPhone ábrelo con Safari, toca el botón compartir y selecciona 'Agregar a pantalla de inicio'. La app funciona sin conexión a internet una vez instalada."}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "TBI CDMX", "item": "https://www.thebartendersinstitute.com/DF"},
+    {"@type": "ListItem", "position": 2, "name": "Inventario de Botellas por Peso", "item": "https://www.thebartendersinstitute.com/DF/inventario-botellas-por-peso.html"}
+  ]
+}
+</script>
+
+<style>
+:root {
+  --r: #ad222f; --r-dk: #8a1a24; --negro: #0f1111;
+  --gris-dk: #2c2c2c; --gris: #666; --gris-cl: #e0e0e0;
+  --bg: #f7f5f2; --bl: #ffffff; --oro: #c9a84c;
+  --verde: #166534; --verde-bg: #f0fdf4; --verde-borde: #bbf7d0;
+  --sans: 'Inter', -apple-system, sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --mono: 'Space Mono', monospace;
+  --max: 760px; --max-wide: 1100px;
+  --pad: clamp(20px, 5vw, 48px); --rad: 6px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--sans); font-size: 17px; color: var(--gris-dk); background: var(--bg); line-height: 1.75; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--r); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: 72px; background: rgba(247,245,242,.97); backdrop-filter: blur(10px); border-bottom: 1px solid var(--gris-cl); display: flex; align-items: center; }
+.nav-in { width: 100%; max-width: var(--max-wide); margin: 0 auto; padding: 0 var(--pad); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.nav-logo img { height: 52px; width: auto; }
+.nav-links { display: flex; gap: 20px; list-style: none; align-items: center; }
+.nav-links a { font-size: 13px; font-weight: 500; color: var(--negro); transition: color .15s; }
+.nav-links a:hover { color: var(--r); text-decoration: none; }
+.nav-cta { background: var(--r) !important; color: #fff !important; padding: 9px 18px !important; border-radius: var(--rad); font-weight: 700 !important; font-size: 13px !important; }
+.nav-cta:hover { background: var(--r-dk) !important; }
+.nav-tog { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; }
+.nav-tog span { display: block; width: 22px; height: 2px; background: var(--negro); border-radius: 2px; }
+.nav-mob { display: none; position: fixed; top: 72px; left: 0; right: 0; background: var(--bg); border-bottom: 1px solid var(--gris-cl); padding: 16px var(--pad) 24px; z-index: 199; flex-direction: column; }
+.nav-mob.open { display: flex; }
+.nav-mob a { font-size: 15px; font-weight: 500; color: var(--negro); padding: 12px 0; border-bottom: 1px solid var(--gris-cl); display: block; }
+.nav-mob a:last-child { border-bottom: none; color: var(--r); font-weight: 700; }
+
+.hero-editorial { padding-top: 72px; background: var(--negro); position: relative; overflow: hidden; }
+.hero-editorial::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, transparent, transparent 40px, rgba(255,255,255,.015) 40px, rgba(255,255,255,.015) 41px); }
+.hero-ed-inner { max-width: var(--max); margin: 0 auto; padding: clamp(48px,7vw,88px) var(--pad); position: relative; z-index: 1; }
+.breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 12px; color: rgba(255,255,255,.4); margin-bottom: 28px; flex-wrap: wrap; }
+.breadcrumb a { color: rgba(255,255,255,.4); transition: color .15s; }
+.breadcrumb a:hover { color: rgba(255,255,255,.8); text-decoration: none; }
+.breadcrumb span { color: rgba(255,255,255,.2); }
+.hero-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3); color: var(--oro); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 12px; border-radius: 99px; margin-bottom: 20px; }
+.hero-ed-h1 { font-family: var(--serif); font-size: clamp(30px, 5vw, 54px); font-weight: 900; color: #fff; line-height: 1.1; letter-spacing: -.02em; margin-bottom: 20px; }
+.hero-ed-h1 em { font-style: italic; color: var(--oro); }
+.hero-lead { font-size: clamp(16px, 2vw, 19px); color: rgba(255,255,255,.7); line-height: 1.75; max-width: 620px; margin-bottom: 32px; }
+.hero-meta { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; font-size: 13px; color: rgba(255,255,255,.4); padding-top: 24px; border-top: 1px solid rgba(255,255,255,.1); }
+.hero-meta strong { color: rgba(255,255,255,.7); }
+.hero-meta-dot { width: 3px; height: 3px; border-radius: 50%; background: rgba(255,255,255,.2); }
+
+.article-wrap { max-width: var(--max); margin: 0 auto; padding: clamp(40px,6vw,72px) var(--pad); }
+.gancho { background: var(--bl); border-left: 4px solid var(--r); border-radius: 0 var(--rad) var(--rad) 0; padding: 24px 28px; margin-bottom: 40px; box-shadow: 0 2px 16px rgba(0,0,0,.06); }
+.gancho p { font-family: var(--serif); font-size: clamp(17px, 2.2vw, 21px); font-style: italic; color: var(--negro); line-height: 1.6; }
+.article-wrap h2 { font-family: var(--serif); font-size: clamp(22px, 3vw, 30px); font-weight: 700; color: var(--negro); line-height: 1.2; margin: 48px 0 16px; letter-spacing: -.01em; }
+.article-wrap h2:first-of-type { margin-top: 0; }
+.article-wrap h3 { font-size: 17px; font-weight: 700; color: var(--negro); margin: 32px 0 10px; display: flex; align-items: center; gap: 10px; }
+.article-wrap h3::before { content: ''; display: block; width: 20px; height: 2px; background: var(--r); flex-shrink: 0; }
+.article-wrap p { font-size: 17px; color: var(--gris-dk); line-height: 1.85; margin-bottom: 20px; }
+.article-wrap strong { color: var(--negro); font-weight: 700; }
+.article-wrap ul { list-style: none; margin: 16px 0 24px; display: flex; flex-direction: column; gap: 10px; }
+.article-wrap ul li { font-size: 16px; color: var(--gris-dk); line-height: 1.7; display: flex; gap: 10px; align-items: flex-start; }
+.article-wrap ul li::before { content: '—'; color: var(--r); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+.sep { display: flex; align-items: center; gap: 12px; margin: 48px 0; }
+.sep::before, .sep::after { content: ''; flex: 1; height: 1px; background: var(--gris-cl); }
+.sep-inner { width: 6px; height: 6px; background: var(--r); border-radius: 50%; flex-shrink: 0; }
+
+.dato { background: #fff5f5; border: 1px solid #fecaca; border-radius: var(--rad); padding: 20px 24px; margin: 28px 0; display: flex; gap: 14px; align-items: flex-start; }
+.dato-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+.dato p { font-size: 15px; color: #7f1d1d; margin: 0; line-height: 1.7; }
+.dato p strong { color: #991b1b; }
+
+.info-box { background: var(--bl); border: 1px solid var(--gris-cl); border-radius: var(--rad); padding: 20px 24px; margin: 28px 0; }
+.info-box-titulo { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gris); margin-bottom: 12px; display: block; }
+.info-box p { font-size: 15px; color: var(--gris-dk); margin: 0; line-height: 1.7; }
+
+/* IMAGEN CON PLACEHOLDER */
+.img-bloque { margin: 28px 0; }
+.img-placeholder { background: var(--bg); border: 2px dashed var(--gris-cl); border-radius: var(--rad); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 40px 20px; text-align: center; }
+.img-placeholder-icon { font-size: 32px; opacity: .4; }
+.img-placeholder-txt { font-size: 13px; color: var(--gris); font-weight: 500; }
+.img-placeholder-url { font-size: 11px; color: var(--gris-cl); font-family: var(--mono); word-break: break-all; }
+.img-real { border-radius: var(--rad); width: 100%; max-width: 400px; margin: 0 auto; }
+.img-caption { font-size: 13px; color: var(--gris); text-align: center; margin-top: 8px; font-style: italic; }
+
+/* DOS COLUMNAS PARA MATRACES */
+.matraces-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 28px 0; }
+.matraz-card { background: var(--bl); border: 1px solid var(--gris-cl); border-radius: var(--rad); overflow: hidden; }
+.matraz-img-wrap { background: #f8f8f8; padding: 20px; display: flex; align-items: center; justify-content: center; min-height: 200px; }
+.matraz-img-wrap img { max-height: 180px; width: auto; object-fit: contain; }
+.matraz-body { padding: 16px; }
+.matraz-tipo { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--r); margin-bottom: 4px; display: block; }
+.matraz-nombre { font-size: 15px; font-weight: 700; color: var(--negro); margin-bottom: 6px; }
+.matraz-desc { font-size: 13px; color: var(--gris); line-height: 1.6; }
+
+/* FÓRMULA */
+.formula-bloque { background: var(--negro); border-radius: var(--rad); padding: 28px 24px; margin: 28px 0; }
+.formula-titulo { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.4); margin-bottom: 16px; display: block; }
+.formula-linea { font-family: var(--mono); font-size: clamp(13px, 2vw, 16px); color: #fff; line-height: 2; padding: 4px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+.formula-linea:last-child { border-bottom: none; }
+.formula-linea .var { color: var(--oro); }
+.formula-linea .op { color: rgba(255,255,255,.4); }
+
+/* EJEMPLO */
+.ejemplo { background: var(--verde-bg); border: 1px solid var(--verde-borde); border-radius: var(--rad); padding: 24px; margin: 28px 0; }
+.ejemplo-titulo { font-size: 13px; font-weight: 700; color: var(--verde); margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+.ejemplo-titulo::before { content: '✓'; }
+.ejemplo-tabla { width: 100%; border-collapse: collapse; }
+.ejemplo-tabla td { font-size: 14px; padding: 8px 0; border-bottom: 1px solid var(--verde-borde); color: var(--gris-dk); }
+.ejemplo-tabla td:first-child { color: var(--gris); width: 60%; }
+.ejemplo-tabla td:last-child { font-weight: 700; color: var(--negro); text-align: right; }
+.ejemplo-tabla tr:last-child td { border-bottom: none; color: var(--verde); font-size: 15px; }
+
+/* PASOS */
+.pasos { display: flex; flex-direction: column; gap: 16px; margin: 28px 0; }
+.paso { background: var(--bl); border: 1px solid var(--gris-cl); border-radius: var(--rad); padding: 20px 20px 20px 16px; display: flex; gap: 16px; align-items: flex-start; }
+.paso-num { width: 32px; height: 32px; background: var(--r); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; flex-shrink: 0; }
+.paso-body { flex: 1; }
+.paso-titulo { font-size: 16px; font-weight: 700; color: var(--negro); margin-bottom: 6px; }
+.paso-desc { font-size: 15px; color: var(--gris-dk); line-height: 1.7; margin: 0; }
+.paso-code { font-family: var(--mono); font-size: 13px; background: var(--bg); border: 1px solid var(--gris-cl); border-radius: 4px; padding: 3px 8px; color: var(--negro); display: inline-block; margin-top: 6px; }
+
+/* TABLA DE DENSIDADES */
+.tabla-wrap { margin: 28px 0; overflow-x: auto; }
+.tabla-densidades { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabla-densidades th { background: var(--negro); color: #fff; padding: 10px 14px; text-align: left; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.tabla-densidades td { padding: 10px 14px; border-bottom: 1px solid var(--gris-cl); color: var(--gris-dk); }
+.tabla-densidades tr:last-child td { border-bottom: none; }
+.tabla-densidades tr:nth-child(even) td { background: var(--bg); }
+.tabla-densidades td:last-child { font-family: var(--mono); font-weight: 700; color: var(--negro); }
+.tabla-nota { font-size: 13px; color: var(--gris); margin-top: 10px; font-style: italic; }
+
+/* APP SECTION */
+.app-header { background: var(--negro); border-radius: var(--rad) var(--rad) 0 0; padding: 24px 28px; position: relative; overflow: hidden; }
+.app-header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(to right, var(--r), var(--oro)); }
+.app-header-inner { display: flex; align-items: flex-start; gap: 16px; }
+.app-icon { width: 52px; height: 52px; background: var(--r); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; }
+.app-header-txt h2 { font-family: var(--serif); font-size: clamp(20px,3vw,26px); color: #fff; margin: 0 0 6px; font-size: 22px; }
+.app-header-txt p { font-size: 14px; color: rgba(255,255,255,.6); margin: 0; line-height: 1.5; }
+.app-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.app-badge { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 99px; }
+.app-badge-verde { background: rgba(74,222,128,.1); border: 1px solid rgba(74,222,128,.3); color: #4ade80; }
+.app-badge-azul { background: rgba(147,197,253,.1); border: 1px solid rgba(147,197,253,.3); color: #93c5fd; }
+.app-badge-oro { background: rgba(201,168,76,.1); border: 1px solid rgba(201,168,76,.3); color: var(--oro); }
+.app-body { background: var(--bl); border: 1px solid var(--gris-cl); border-top: none; border-radius: 0 0 var(--rad) var(--rad); padding: 28px; margin-bottom: 28px; }
+
+/* SCREENSHOTS GRID */
+.screenshots-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0; }
+.screenshot-slot { background: var(--bg); border: 2px dashed var(--gris-cl); border-radius: var(--rad); aspect-ratio: 9/19; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 16px; text-align: center; }
+.screenshot-slot-icon { font-size: 28px; opacity: .35; }
+.screenshot-slot-txt { font-size: 12px; color: var(--gris); font-weight: 500; line-height: 1.4; }
+.screenshot-slot-url { font-size: 10px; color: var(--gris-cl); font-family: var(--mono); word-break: break-all; margin-top: 4px; }
+
+/* INSTALACIÓN */
+.install-tabs { display: flex; gap: 0; margin-bottom: 0; border-bottom: 2px solid var(--gris-cl); }
+.install-tab { padding: 10px 20px; font-size: 14px; font-weight: 700; color: var(--gris); cursor: pointer; border: none; background: none; border-bottom: 2px solid transparent; margin-bottom: -2px; transition: all .15s; }
+.install-tab.activo { color: var(--r); border-bottom-color: var(--r); }
+.install-panel { display: none; padding: 24px 0 0; }
+.install-panel.activo { display: block; }
+.install-paso { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+.install-paso:last-child { margin-bottom: 0; }
+.install-num { width: 26px; height: 26px; background: var(--negro); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 900; flex-shrink: 0; margin-top: 2px; }
+.install-txt { font-size: 15px; color: var(--gris-dk); line-height: 1.7; }
+.install-txt strong { color: var(--negro); }
+
+.github-btn { display: inline-flex; align-items: center; gap: 10px; background: var(--negro); color: #fff; padding: 13px 22px; border-radius: var(--rad); font-size: 15px; font-weight: 700; text-decoration: none; transition: background .15s; margin-top: 20px; }
+.github-btn:hover { background: #1a2020; text-decoration: none; }
+
+/* FAQ */
+.faq-wrap { margin: 48px 0; }
+.faq-titulo { font-family: var(--serif); font-size: clamp(20px, 2.8vw, 26px); color: var(--negro); margin-bottom: 24px; }
+.faq-item { border-bottom: 1px solid var(--gris-cl); overflow: hidden; }
+.faq-item:first-of-type { border-top: 1px solid var(--gris-cl); }
+.faq-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; background: none; border: none; cursor: pointer; text-align: left; }
+.faq-q { font-size: 16px; font-weight: 700; color: var(--negro); line-height: 1.4; }
+.faq-ico { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--gris-cl); display: flex; align-items: center; justify-content: center; color: var(--gris); transition: all .2s; }
+.faq-item.open .faq-ico { background: var(--r); border-color: var(--r); color: #fff; transform: rotate(45deg); }
+.faq-body { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
+.faq-body.open { max-height: 400px; }
+.faq-body p { font-size: 15px; color: var(--gris); padding-bottom: 20px; margin: 0; }
+
+.cta-final { background: var(--r); border-radius: var(--rad); padding: 36px 32px; margin: 48px 0 0; text-align: center; }
+.cta-final h3 { font-family: var(--serif); font-size: clamp(20px, 3vw, 26px); color: #fff; margin-bottom: 10px; }
+.cta-final p { font-size: 15px; color: rgba(255,255,255,.8); margin-bottom: 24px; line-height: 1.7; }
+.cta-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.cta-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: var(--rad); font-family: var(--sans); font-size: 15px; font-weight: 700; cursor: pointer; border: none; text-decoration: none; transition: all .15s; white-space: nowrap; }
+.cta-btn-bl { background: #fff; color: var(--r); }
+.cta-btn-bl:hover { background: #f5f5f5; text-decoration: none; }
+.cta-btn-out { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.5); }
+.cta-btn-out:hover { border-color: #fff; background: rgba(255,255,255,.1); text-decoration: none; }
+
+.firma { display: flex; align-items: center; gap: 14px; padding: 20px 0; margin: 0 0 40px; border-bottom: 1px solid var(--gris-cl); }
+.firma-logo { height: 36px; width: auto; opacity: .7; }
+.firma-txt { font-size: 13px; color: var(--gris); line-height: 1.5; }
+.firma-txt strong { color: var(--negro); display: block; }
+
+.aviso-pi { background: var(--bg); border: 1px solid var(--gris-cl); border-radius: var(--rad); padding: 20px 24px; margin: 32px 0 0; }
+.aviso-pi p { font-size: 13px; color: var(--gris); line-height: 1.7; margin: 0; }
+.aviso-pi strong { color: var(--negro); }
+
+.wa-wrap { position: fixed; bottom: 24px; right: 24px; z-index: 190; }
+.wa-pulse { position: absolute; inset: 0; border-radius: 50%; background: #25d366; animation: wa-r 2.4s ease-out infinite; }
+.wa-pulse.d { animation-delay: .8s; }
+.wa-btn { position: relative; width: 52px; height: 52px; background: #25d366; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 2; text-decoration: none; }
+.wa-btn svg { width: 26px; height: 26px; }
+@keyframes wa-r { 0%{transform:scale(1);opacity:.65} 80%{transform:scale(2.2);opacity:0} 100%{transform:scale(2.2);opacity:0} }
+
+.footer-simple { background: var(--negro); padding: 32px var(--pad); text-align: center; }
+.footer-simple img { height: 52px; width: auto; filter: brightness(0) invert(1); opacity: .5; margin: 0 auto 14px; }
+.footer-simple p { font-size: 13px; color: rgba(255,255,255,.3); line-height: 1.7; }
+.footer-simple a { color: rgba(255,255,255,.4); transition: color .15s; }
+.footer-simple a:hover { color: rgba(255,255,255,.7); text-decoration: none; }
+
+@media(max-width:700px) {
+  .nav-links { display: none; } .nav-tog { display: flex; }
+  .matraces-grid { grid-template-columns: 1fr; }
+  .screenshots-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .cta-final { padding: 28px 20px; }
+  .app-body { padding: 20px; }
+}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TCBN2ZQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<nav class="nav" role="navigation">
+  <div class="nav-in">
+    <a href="https://www.thebartendersinstitute.com/DF/" class="nav-logo">
+      <img src="https://www.thebartendersinstitute.com/DF/images/thebertendersinstitute_logo.png" alt="The Bartenders Institute" height="52" loading="eager">
+    </a>
+    <ul class="nav-links">
+      <li><a href="https://www.thebartendersinstitute.com/DF/">TBI CDMX</a></li>
+      <li><a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html">Curso Bartender</a></li>
+      <li><a href="https://www.thebartendersinstitute.com/DF/curso-mixologia-ciudad-de-mexico.html">Diplomado Mixólogo</a></li>
+      <li><a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html" class="nav-cta">Inscribirme</a></li>
+    </ul>
+    <button class="nav-tog" onclick="navToggle()"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="nav-mob" id="navMob">
+  <a href="https://www.thebartendersinstitute.com/DF/" onclick="navClose()">TBI CDMX</a>
+  <a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html" onclick="navClose()">Curso Bartender</a>
+  <a href="https://www.thebartendersinstitute.com/DF/curso-mixologia-ciudad-de-mexico.html" onclick="navClose()">Diplomado Mixólogo</a>
+  <a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html" onclick="navClose()">Inscribirme →</a>
+</div>
+
+<div class="hero-editorial">
+  <div class="hero-ed-inner">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="https://www.thebartendersinstitute.com/DF/">TBI CDMX</a>
+      <span>›</span>
+      <span style="color:rgba(255,255,255,.6);">Inventario por Peso</span>
+    </nav>
+    <div class="hero-tag">Herramienta técnica · Gestión de Bar</div>
+    <h1 class="hero-ed-h1">Cómo hacer <em>inventario de botellas</em> por peso</h1>
+    <p class="hero-lead">El inventario visual tiene un margen de error constante. El Método TBI usa la báscula para convertir gramos en mililitros con precisión real — y una app gratuita para automatizarlo todo.</p>
+    <div class="hero-meta">
+      <strong>The Bartenders Institute</strong>
+      <span class="hero-meta-dot"></span>
+      <span>17 años formando profesionales en México</span>
+      <span class="hero-meta-dot"></span>
+      <span>12 min de lectura</span>
+    </div>
+  </div>
+</div>
+
+<main class="article-wrap">
+
+  <div class="firma">
+    <img class="firma-logo" src="https://www.thebartendersinstitute.com/DF/images/thebertendersinstitute_logo.png" alt="The Bartenders Institute">
+    <div class="firma-txt">
+      <strong>The Bartenders Institute</strong>
+      Método TBI de Inventario por Peso · Desarrollado e implementado en 17 años de formación profesional en México
+    </div>
+  </div>
+
+  <div class="gancho">
+    <p>"Hacer el inventario calculando visualmente si la botella está a la mitad, a tres cuartos o a un cuarto genera variaciones constantes en tus reportes. El inventario visual oculta mermas y fugas de rendimiento que afectan tu rentabilidad real al final del mes."</p>
+  </div>
+
+  <p>A lo largo de 17 años formando bartenders en México, en The Bartenders Institute hemos desarrollado e implementado el <strong>Método de Inventario por Peso</strong> como herramienta para un control más preciso en barras profesionales. En esta guía detallamos el procedimiento técnico paso a paso para implementarlo en cualquier centro de consumo.</p>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <h2>Fundamentos del pesaje de botellas</h2>
+
+  <p>Para desarrollar un sistema de pesaje con precisión operativa, es necesario comprender la naturaleza de los materiales con los que trabajamos:</p>
+
+  <ul>
+    <li><strong>Variación en el peso del vidrio:</strong> Dos botellas de la misma marca pueden registrar pesos distintos aun estando completamente llenas. Por esto el método se basa en el seguimiento individual de cada recipiente, no en un peso estándar genérico.</li>
+    <li><strong>Diferencia en los líquidos:</strong> Un mililitro de destilado puro, un mililitro de licor de café o un mililitro de jarabe tienen masas diferentes. El éxito del control por peso radica en traducir los gramos perdidos a volumen usando la referencia práctica de cada líquido.</li>
+  </ul>
+
+  <div class="info-box">
+    <span class="info-box-titulo">Principio del método</span>
+    <p>Controlamos botellas como unidades individuales y convertimos el peso perdido en volumen consumido.</p>
+  </div>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <h2>Los límites de los métodos tradicionales</h2>
+
+  <h3>El sistema del "punteo" decimal (0.9, 0.8, 0.7…)</h3>
+  <p>Estimar el contenido en décimas sigue dependiendo de la percepción visual del encargado, las condiciones de luz al cierre del turno y la forma irregular de las botellas — más anchas en la base que en el cuello. Mantiene un margen de error variable en el inventario mensual.</p>
+
+  <h3>Registrar únicamente el peso en gramos</h3>
+  <p>Anotar el peso bruto sin convertirlo genera una base de datos incompleta. Los establecimientos venden porciones en onzas o mililitros — mantener registros solo en gramos impide cruzar la información directamente con el sistema de ventas (POS).</p>
+
+  <div class="dato">
+    <span class="dato-icon">⚠️</span>
+    <p>Perder 100 gramos de un destilado ligero representa un volumen diferente a perder 100 gramos de un jarabe denso. <strong>El pesaje es efectivo únicamente cuando los gramos se transforman en unidades de volumen.</strong></p>
+  </div>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <h2>Procedimiento para determinar la referencia operativa</h2>
+
+  <p>Para transformar gramos en volumen, se requiere conocer la relación masa/volumen de cada bebida. Para la operación práctica de una barra, la <strong>gravedad específica</strong> nos sirve como referencia directa para saber cuántos gramos pesa cada mililitro de líquido.</p>
+
+  <div class="matraces-grid">
+    <div class="matraz-card">
+      <div class="matraz-img-wrap">
+        <img src="https://laboratorioscertus.com.mx/559-large_default/matraz-volumetrico-aforado-100ml-clase-b-tapon-de-polipropileno-eisco.jpg" alt="Matraz volumétrico aforado de 100 mL para medir densidad de licores en inventario de bar" loading="lazy" class="matraz-img-wrap img">
+      </div>
+      <div class="matraz-body">
+        <span class="matraz-tipo">Opción Principal — Recomendada</span>
+        <p class="matraz-nombre">Probeta aforada · 100 mL</p>
+        <p class="matraz-desc">Reduce el error relativo. Manejar 100 mL equilibra pequeñas variaciones en la lectura del menisco. Ideal para la operación general de la barra.</p>
+      </div>
+    </div>
+    <div class="matraz-card">
+      <div class="matraz-img-wrap">
+        <img src="https://laboratorioscertus.com.mx/529-large_default/matraz-volumetrico-aforado-10ml-clase-a-tapon-plano-de-vidrio-eisco.jpg" alt="Matraz volumétrico aforado de 10 mL para medir densidad de destilados con alta precisión" loading="lazy" class="matraz-img-wrap img">
+      </div>
+      <div class="matraz-body">
+        <span class="matraz-tipo">Opción Secundaria</span>
+        <p class="matraz-nombre">Matraz aforado · 10 mL</p>
+        <p class="matraz-desc">Solo si se cuenta con báscula de alta precisión (resolución de 0.1 g o joyería). El resultado se multiplica por 10 para estandarizar la referencia.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Pasos para realizar la medición</h3>
+  <div class="pasos">
+    <div class="paso"><span class="paso-num">1</span><div class="paso-body"><p class="paso-titulo">Tarar la báscula</p><p class="paso-desc">Coloca el recipiente volumétrico (completamente seco) sobre la báscula digital. Presiona <strong>Tara</strong> para poner en cero, aislando el peso del contenedor.</p></div></div>
+    <div class="paso"><span class="paso-num">2</span><div class="paso-body"><p class="paso-titulo">Verter el líquido</p><p class="paso-desc">Vierte el líquido de forma precisa hasta la línea de aforo correspondiente (100 mL o 10 mL). Registra el peso neto en gramos.</p></div></div>
+    <div class="paso"><span class="paso-num">3</span><div class="paso-body"><p class="paso-titulo">Calcular el factor</p><p class="paso-desc">Divide los gramos obtenidos entre los mililitros medidos para fijar el factor de conversión.<br><span class="paso-code">Ejemplo: 109.5 g ÷ 100 mL = 1.095 g/mL</span></p></div></div>
+  </div>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <h2>El Método de Control en 4 Pasos</h2>
+
+  <div class="pasos">
+    <div class="paso"><span class="paso-num">1</span><div class="paso-body"><p class="paso-titulo">Registro e identificación única</p><p class="paso-desc">Toda botella que se transfiere del almacén a la barra recibe una etiqueta con código único (ej: <span class="paso-code">A0001</span>). Se registra su peso inicial completo — vidrio más líquido — como punto de partida exacto.</p></div></div>
+    <div class="paso"><span class="paso-num">2</span><div class="paso-body"><p class="paso-titulo">Operación de servicio</p><p class="paso-desc">La botella se integra a la contrabarra para el servicio diario. Se dosifican los licores mediante jiggers para respetar las recetas del establecimiento.</p></div></div>
+    <div class="paso"><span class="paso-num">3</span><div class="paso-body"><p class="paso-titulo">Pesaje de auditoría</p><p class="paso-desc">Al concluir el periodo de inventario, se toma la botella identificada y se coloca en la báscula para registrar su peso actual en gramos.</p></div></div>
+    <div class="paso"><span class="paso-num">4</span><div class="paso-body"><p class="paso-titulo">Conversión técnica a volumen</p><p class="paso-desc">Se resta el peso actual del inicial para obtener los gramos desalojados. Se aplica la fórmula de conversión.</p></div></div>
+  </div>
+
+  <div class="formula-bloque">
+    <span class="formula-titulo">Fórmula del Método TBI</span>
+    <div class="formula-linea"><span class="var">Volumen Consumido (mL)</span> <span class="op">= (</span><span class="var">Peso Inicial</span> <span class="op">−</span> <span class="var">Peso Actual</span><span class="op">) ÷</span> <span class="var">Factor de Gravedad Específica</span></div>
+    <div class="formula-linea"><span class="var">Volumen Restante (mL)</span> <span class="op">=</span> <span class="var">Capacidad (mL)</span> <span class="op">−</span> <span class="var">Volumen Consumido (mL)</span></div>
+    <div class="formula-linea"><span class="var">Porcentaje Restante</span> <span class="op">=</span> <span class="var">Volumen Restante</span> <span class="op">÷</span> <span class="var">Capacidad</span> <span class="op">× 100</span></div>
+  </div>
+
+  <div class="ejemplo">
+    <p class="ejemplo-titulo">Ejemplo real — Botella A0001 · Licor de Café</p>
+    <table class="ejemplo-tabla">
+      <tr><td>Peso inicial (llena)</td><td>1,250 g</td></tr>
+      <tr><td>Peso actual (auditoría)</td><td>980 g</td></tr>
+      <tr><td>Gramos consumidos</td><td>270 g</td></tr>
+      <tr><td>Factor de gravedad específica</td><td>1.095</td></tr>
+      <tr><td>Volumen consumido</td><td>246.57 mL</td></tr>
+      <tr><td>Capacidad nominal de la botella</td><td>750 mL</td></tr>
+      <tr><td>Volumen restante</td><td>503.43 mL</td></tr>
+    </table>
+  </div>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <h2>Tabla de referencia de gravedad específica</h2>
+  <p>Esta tabla contiene los valores de gravedad específica de uso común en la industria coctelera. Funciona como guía de inicio — cada establecimiento debe validar la densidad de sus propios productos mediante el protocolo de medición para mayor precisión.</p>
+
+  <div class="tabla-wrap">
+    <table class="tabla-densidades">
+      <thead>
+        <tr><th>Licor / Producto</th><th>Marca de Referencia</th><th>g/mL</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Amaretto</td><td>Disaronno</td><td>1.0800</td></tr>
+        <tr><td>B &amp; B</td><td>B &amp; B</td><td>1.0240</td></tr>
+        <tr><td>Benedictine</td><td>Benedictine</td><td>1.0720</td></tr>
+        <tr><td>Blackberry Schnapps</td><td>Black Haus</td><td>1.0331</td></tr>
+        <tr><td>Blue Curaçao</td><td>Finest Call</td><td>1.1292</td></tr>
+        <tr><td>Campari</td><td>Campari</td><td>1.0664</td></tr>
+        <tr><td>Cappuccino Liqueur</td><td>Godiva</td><td>1.0749</td></tr>
+        <tr><td>Chartreuse (Green and Yellow)</td><td>Chartreuse</td><td>0.9980</td></tr>
+        <tr><td>Chocolate Cream Liqueur</td><td>Godiva</td><td>1.0773</td></tr>
+        <tr><td>Chocolate Liqueur</td><td>Godiva</td><td>1.0791</td></tr>
+        <tr><td>Cinnamon Schnapps</td><td>Goldschläger</td><td>1.0287</td></tr>
+        <tr><td>Cocoa Cream</td><td>Tequila Rose</td><td>1.0750</td></tr>
+        <tr><td>Coffee Liqueur</td><td>Tia Maria</td><td>1.0950</td></tr>
+        <tr><td>Coffee Liqueur</td><td>Kahlúa</td><td>1.0790</td></tr>
+        <tr><td>Grenadine</td><td>Finest Call</td><td>1.2867</td></tr>
+        <tr><td>Hazelnut Liqueur</td><td>Frangelico</td><td>1.0650</td></tr>
+        <tr><td>Irish Cream</td><td>Carolans</td><td>1.0550</td></tr>
+        <tr><td>Irish Cream</td><td>Baileys</td><td>1.0570</td></tr>
+        <tr><td>Irish Cream with Caramel</td><td>Baileys</td><td>1.0712</td></tr>
+        <tr><td>Irish Cream with Mint</td><td>Baileys</td><td>1.0706</td></tr>
+        <tr><td>Jägermeister</td><td>Jägermeister</td><td>1.0072</td></tr>
+        <tr><td>Java Cream</td><td>Tequila Rose</td><td>1.0750</td></tr>
+        <tr><td>Marula Cream Liqueur</td><td>Amarula</td><td>1.0495</td></tr>
+        <tr><td>Orange Liqueur</td><td>Cointreau</td><td>1.0385</td></tr>
+        <tr><td>Orange Liqueur</td><td>Grand Marnier</td><td>1.0300</td></tr>
+        <tr><td>Peach Schnapps</td><td>Archers</td><td>1.1029</td></tr>
+        <tr><td>Peppermint Schnapps</td><td>Rumple Minze</td><td>1.0262</td></tr>
+        <tr><td>Raspberry Liqueur</td><td>Chambord</td><td>1.1300</td></tr>
+        <tr><td>Sambuca</td><td>Romana Sambuca</td><td>1.0900</td></tr>
+        <tr><td>Southern Comfort</td><td>Southern Comfort</td><td>0.9700</td></tr>
+        <tr><td>Strawberry Cream</td><td>Tequila Rose</td><td>1.0750</td></tr>
+      </tbody>
+    </table>
+    <p class="tabla-nota">* Los valores son referencias operativas de uso común. Cada establecimiento debe validar la densidad de sus productos con el protocolo de medición descrito arriba.</p>
+  </div>
+
+  <div class="sep"><span class="sep-inner"></span></div>
+
+  <!-- APP SECTION -->
+  <div class="app-header">
+    <div class="app-header-inner">
+      <div class="app-icon">⚖️</div>
+      <div class="app-header-txt">
+        <h2>TBI Inventory</h2>
+        <p>App gratuita para inventario de botellas por peso · Desarrollada por The Bartenders Institute</p>
+        <div class="app-badges">
+          <span class="app-badge app-badge-verde">Gratuita</span>
+          <span class="app-badge app-badge-verde">Código abierto · MIT</span>
+          <span class="app-badge app-badge-azul">Sin servidor</span>
+          <span class="app-badge app-badge-azul">iOS y Android</span>
+          <span class="app-badge app-badge-oro">Sin suscripción</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-body">
+
+    <p>En lugar de hacer los cálculos manualmente al cierre de turno, TBI Inventory automatiza por completo el proceso: ingresas el peso actual de cada botella y la app calcula al instante los mililitros consumidos, el volumen restante y el porcentaje de llenado.</p>
+
+    <h3>Capturas de pantalla</h3>
+    <div class="screenshots-grid">
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <img src="https://www.thebartendersinstitute.com/images/tbi-inventory-screenshot-1.jpg" alt="TBI Inventory — Pantalla principal de pesaje de botellas" loading="lazy" style="width:100%;border-radius:var(--rad);border:1px solid var(--gris-cl);">
+        <p style="font-size:12px;color:var(--gris);text-align:center;margin:0;">Pantalla principal — Pesaje de botellas</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <img src="https://www.thebartendersinstitute.com/images/tbi-inventory-screenshot-2.jpg" alt="TBI Inventory — Catálogo de productos y densidades" loading="lazy" style="width:100%;border-radius:var(--rad);border:1px solid var(--gris-cl);">
+        <p style="font-size:12px;color:var(--gris);text-align:center;margin:0;">Catálogo de productos y densidades</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <img src="https://www.thebartendersinstitute.com/images/tbi-inventory-screenshot-3.jpg" alt="TBI Inventory — Reporte de consumo exportable en CSV" loading="lazy" style="width:100%;border-radius:var(--rad);border:1px solid var(--gris-cl);">
+        <p style="font-size:12px;color:var(--gris);text-align:center;margin:0;">Reporte de consumo exportable CSV</p>
+      </div>
+    </div>
+
+    <h3>Características principales</h3>
+    <ul>
+      <li><strong>Sin servidor.</strong> Todo funciona en el dispositivo. No requiere internet después de la primera carga.</li>
+      <li><strong>Instala como app.</strong> Funciona como aplicación nativa en celular y tablet sin pasar por ninguna tienda.</li>
+      <li><strong>Catálogo precargado.</strong> 14 productos de referencia con sus densidades TBI listas para usar.</li>
+      <li><strong>Densidades propias.</strong> Registra la densidad de cualquier producto con probeta de 100 mL o matraz de 10 mL.</li>
+      <li><strong>Trazabilidad completa.</strong> Cada botella tiene código único, historial de lecturas y registro de quién hizo cada pesaje.</li>
+      <li><strong>Backup y restauración.</strong> Exporta datos en JSON e impórtalos en otro dispositivo.</li>
+      <li><strong>Reportes exportables.</strong> Inventario actual y consumo por período en CSV.</li>
+    </ul>
+
+    <h3>Cómo instalar en tu celular</h3>
+
+    <div class="install-tabs">
+      <button class="install-tab activo" onclick="switchTab(this,'android')">Android</button>
+      <button class="install-tab" onclick="switchTab(this,'ios')">iPhone / iPad</button>
+    </div>
+
+    <div class="install-panel activo" id="panel-android">
+      <div class="install-paso">
+        <span class="install-num">1</span>
+        <p class="install-txt"><strong>Descarga el archivo.</strong> Entra al repositorio desde tu celular, toca el archivo <code>index.html</code> y toca el ícono de descarga (flecha hacia abajo) o el botón "Raw". El archivo se descarga a tu carpeta de Descargas.</p>
+      </div>
+      <div class="install-paso">
+        <span class="install-num">2</span>
+        <p class="install-txt"><strong>Ábrelo en Chrome.</strong> Abre el explorador de archivos, entra a Descargas, toca el archivo <code>index.html</code>. Si el sistema pregunta con qué app abrirlo, selecciona <strong>Chrome</strong>.</p>
+      </div>
+      <div class="install-paso">
+        <span class="install-num">3</span>
+        <p class="install-txt"><strong>Agrégalo a tu pantalla de inicio.</strong> Con la app abierta en Chrome, toca el menú (tres puntos arriba a la derecha), selecciona <strong>"Agregar a pantalla de inicio"</strong>, confirma el nombre y toca Agregar. La app aparece como cualquier otra aplicación.</p>
+      </div>
+    </div>
+
+    <div class="install-panel" id="panel-ios">
+      <div class="install-paso">
+        <span class="install-num">1</span>
+        <p class="install-txt"><strong>Descarga el archivo.</strong> Entra al repositorio desde tu iPhone, toca el archivo <code>index.html</code> y toca el ícono de descarga. El archivo se descarga a la app Archivos.</p>
+      </div>
+      <div class="install-paso">
+        <span class="install-num">2</span>
+        <p class="install-txt"><strong>Ábrelo en Safari.</strong> Abre la app <strong>Archivos</strong>, entra a Descargas, toca el archivo <code>index.html</code>. Se abre directamente en Safari.</p>
+      </div>
+      <div class="install-paso">
+        <span class="install-num">3</span>
+        <p class="install-txt"><strong>Agrégalo a tu pantalla de inicio.</strong> Con la app abierta en Safari, toca el botón de compartir (cuadro con flecha hacia arriba, en la barra inferior), desliza hacia abajo y selecciona <strong>"Agregar a pantalla de inicio"</strong>. Confirma el nombre y toca Agregar.</p>
+      </div>
+    </div>
+
+    <p style="font-size:14px;color:var(--gris);margin-top:16px;">Una vez instalada, la app funciona sin conexión a internet. Úsala siempre desde el ícono en tu pantalla de inicio.</p>
+
+    <a href="https://github.com/thebartendersinstitute/tbi-inventory" target="_blank" rel="noopener noreferrer" class="github-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+      Descargar TBI Inventory en GitHub
+    </a>
+
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-wrap">
+    <p class="faq-titulo">Preguntas frecuentes</p>
+    <div class="faq-item">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">¿Por qué es mejor el inventario por peso que el inventario visual?</span>
+        <span class="faq-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg></span>
+      </button>
+      <div class="faq-body"><p>El inventario visual depende de la percepción de quien lo hace. Dos personas mirando la misma botella pueden estimar contenidos diferentes. Bajo luz tenue, al cierre del turno, con botellas de formas irregulares, el error se multiplica. El pesaje elimina la subjetividad — la báscula siempre da el mismo número.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">¿Cómo se calcula el volumen consumido de una botella por peso?</span>
+        <span class="faq-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg></span>
+      </button>
+      <div class="faq-body"><p>Volumen Consumido (mL) = (Peso Inicial en gramos − Peso Actual en gramos) ÷ Factor de Gravedad Específica del líquido. Por ejemplo: 270 g consumidos ÷ 1.095 (Kahlúa) = 246.57 mL consumidos.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">¿Cuál es la densidad del Kahlúa para inventario por peso?</span>
+        <span class="faq-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg></span>
+      </button>
+      <div class="faq-body"><p>La gravedad específica operativa del Kahlúa (Coffee Liqueur) es de 1.079 g/mL según la tabla de referencia TBI. Esto significa que cada mililitro de Kahlúa pesa aproximadamente 1.079 gramos.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">¿Qué es TBI Inventory y cómo funciona?</span>
+        <span class="faq-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg></span>
+      </button>
+      <div class="faq-body"><p>TBI Inventory es una app gratuita y de código abierto (licencia MIT) para inventario de botellas por peso en bares, restaurantes y hoteles. Funciona como un único archivo HTML sin necesidad de servidor. Se instala desde el navegador en iOS y Android y no requiere internet después de la primera carga.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">¿Cómo instalar TBI Inventory en el celular?</span>
+        <span class="faq-ico"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 5v14M5 12h14"/></svg></span>
+      </button>
+      <div class="faq-body"><p>Descarga el archivo index.html del repositorio en GitHub. En Android ábrelo con Chrome y selecciona "Agregar a pantalla de inicio". En iPhone ábrelo con Safari, toca el botón compartir y selecciona "Agregar a pantalla de inicio". Funciona sin internet una vez instalada.</p></div>
+    </div>
+  </div>
+
+  <div class="cta-final">
+    <h3>Fórmate con criterio profesional real</h3>
+    <p>El control de inventario es uno de los pilares de la formación en TBI. En nuestros programas aprendes a operar una barra con los mismos estándares que exige la alta hospitalidad.</p>
+    <div class="cta-btns">
+      <a href="https://www.thebartendersinstitute.com/DF/curso-mixologia-ciudad-de-mexico.html" class="cta-btn cta-btn-bl">
+        Diplomado Mixólogo Profesional
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html" class="cta-btn cta-btn-out">Curso Bartender Intensivo</a>
+    </div>
+  </div>
+
+  <div class="aviso-pi">
+    <p><strong>© 2026 The Bartenders Institute. Todos los derechos reservados.</strong> La estructura didáctica, el Método TBI de Inventario por Peso, el procedimiento de medición de densidad práctica y los materiales explicativos son propiedad intelectual exclusiva de The Bartenders Institute. El código de la aplicación TBI Inventory se distribuye bajo licencia MIT especificada en el repositorio oficial.</p>
+  </div>
+
+</main>
+
+<div class="wa-wrap">
+  <span class="wa-pulse"></span>
+  <span class="wa-pulse d"></span>
+  <a class="wa-btn" href="https://wa.me/5215511347894?text=Hola%2C%20le%C3%AD%20sobre%20el%20m%C3%A9todo%20de%20inventario%20por%20peso%20TBI%20y%20me%20interesa%20saber%20m%C3%A1s." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.556 4.121 1.523 5.847L.057 23.882l6.197-1.443A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.002-1.368l-.36-.214-3.68.857.875-3.597-.235-.371A9.818 9.818 0 1112 21.818z"/></svg>
+  </a>
+</div>
+
+<footer class="footer-simple">
+  <img src="https://www.thebartendersinstitute.com/DF/images/thebertendersinstitute_logo.png" alt="The Bartenders Institute">
+  <p>
+    <a href="https://www.thebartendersinstitute.com/DF/">TBI Ciudad de México</a> ·
+    <a href="https://www.thebartendersinstitute.com/DF/curso-barman-ciudad-de-mexico.html">Curso Bartender</a> ·
+    <a href="https://www.thebartendersinstitute.com/DF/curso-mixologia-ciudad-de-mexico.html">Diplomado Mixólogo</a> ·
+    <a href="https://github.com/thebartendersinstitute/tbi-inventory" target="_blank" rel="noopener">TBI Inventory en GitHub</a>
+  </p>
+  <p style="margin-top:10px;">2026 © The Bartenders Institute · <a href="https://www.thebartendersinstitute.com/DF">thebartendersinstitute.com/DF</a></p>
+</footer>
+
+<script>
+function navToggle(){ document.getElementById('navMob').classList.toggle('open'); }
+function navClose(){ document.getElementById('navMob').classList.remove('open'); }
+window.addEventListener('scroll', function(){ if(window.scrollY>10) document.getElementById('navMob').classList.remove('open'); }, {passive:true});
+
+function faqToggle(btn){
+  var item = btn.closest('.faq-item');
+  var isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); i.querySelector('.faq-body').classList.remove('open'); });
+  if(!isOpen){ item.classList.add('open'); item.querySelector('.faq-body').classList.add('open'); }
+}
+
+function switchTab(btn, panel){
+  document.querySelectorAll('.install-tab').forEach(function(t){ t.classList.remove('activo'); });
+  document.querySelectorAll('.install-panel').forEach(function(p){ p.classList.remove('activo'); });
+  btn.classList.add('activo');
+  document.getElementById('panel-' + panel).classList.add('activo');
+}
+</script>
+</body>
+</html>
